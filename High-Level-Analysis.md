@@ -23,13 +23,9 @@ Students can register on CampusNest by providing their .edu email address, name,
 User Stories:
 
 *   As a student, I want to create an account using my .edu email address so that I can access the platform.
-    
 *   As a student, I want to verify my email so that my account becomes active.
-    
 *   As a student, I want to log into my account using my email and password.
-    
 *   As a student, I want to reset my password via email if I forget it.
-    
 *   As a student, I want to edit my profile information including name and preferences.
     
 
@@ -40,35 +36,21 @@ Students can create housing listings with details like rent, location, room type
 User Stories:
 
 *   As a student, I want to create a housing listing with rent and location details.
-    
 *   As a student, I want to browse available housing filtered by my budget and preferred location.
-    
 *   As a student, I want to view complete listing details including photos and amenities.
-    
 *   As a student, I want to update my listing when details change.
-    
 *   As a student, I want to delete my listing when I find a tenant.
     
-
-  
-  
-  
-  
 
 ### CRUD and Browse Marketplace Info - Student
 
 Students can post items for sale with descriptions, prices, and photos. They can browse marketplace items by category such as furniture, electronics, or textbooks. Students can search for specific items using keywords. They can update their item listings with new prices or details. Students can mark items as sold when transactions are complete.
 
 User Stories:
-
 *   As a student, I want to post items for sale with photos and prices.
-    
 *   As a student, I want to browse marketplace items by category.
-    
 *   As a student, I want to search for specific items I need.
-    
 *   As a student, I want to update my item listing details.
-    
 *   As a student, I want to mark my items as sold.
     
 
