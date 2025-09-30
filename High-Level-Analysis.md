@@ -71,14 +71,26 @@ User Stories:
 *   As a student, I want to view other users' ratings before contacting them.
 *   As a student, I want to see both positive and negative reviews for balanced perspective.
 
-### Creating Profile - Student/Moderator
-Students can create a comprehensive profile with personal information, university affiliation, and contact preferences. They can add a profile photo and write a bio. Students can specify their housing situation status and marketplace activity. They can set privacy preferences for what information is visible to other users.
+### Managing Profiles - Student/Moderator
+Students can create and customize their personal profiles after registering on the platform. They can add a profile photo, write a bio, and specify their university affiliation to build trust within the community. Students can update their personal information including contact preferences and notification settings. They can set lifestyle preferences such as smoking habits, pet preferences, cleanliness standards, and sleep schedules to help with roommate matching. Students can also specify housing preferences including budget range and preferred neighborhoods. Privacy controls allow students to manage what information is visible to other users on the platform.
 
 User Stories:
-*   As a student, I want to create a profile with my basic information.
-*   As a student, I want to add a profile photo to build trust.
-*   As a student, I want to control what information others can see.
-*   As a student, I want to display my university affiliation.
+*   As a student, I want to create a profile with my basic information and photo so that others can learn about me.
+*   As a student, I want to edit my profile information when my details change.
+*   As a student, I want to set lifestyle preferences so I can find compatible roommates.
+*   As a student, I want to specify my housing preferences including budget and location.
+*   As a student, I want to control what information is visible to other users for privacy.
+*   As a student, I want to display my university affiliation to build trust in the community.
+
+### Registering and Authenticating Accounts - Student
+Students can register on CampusNest by providing their .edu email address, name, and password. The system automatically verifies the .edu domain to ensure only legitimate university students can join. Students receive a verification email with a confirmation link to activate their account. Once verified, they can log into the platform using their email and password credentials. If students forget their password, they can reset it through a secure email verification process. The authentication system maintains session security and provides logout functionality.
+
+User Stories:
+*   As a student, I want to create an account using my .edu email address so that I can access the platform.
+*   As a student, I want to verify my email so that my account becomes active.
+*   As a student, I want to log into my account using my email and password.
+*   As a student, I want to reset my password via email if I forget it.
+*   As a student, I want to securely log out of my account when I'm done.
 
 ### Searching Housing - Student
 Students can browse available housing using filters for price, neighborhood, move-in date, and room type. They can view detailed listing information including photos, descriptions, and amenities. Students can save their favorite listings for later review and compare multiple options side by side.
@@ -143,7 +155,7 @@ User Stories:
 *   As the system, I want to maintain an updated list of NYC university domains.
 *   As the system, I want to log failed verification attempts for security monitoring.
 
-## User Stories for Account Registration & Management
+## User Stories for Registering and Authenticating Accounts
 
 ### As a student, I want to create an account using my .edu email address so that I can access the platform.
 User Story: Students need a simple and secure way to join the CampusNest platform. By requiring a .edu email address, we ensure that only verified students can access our community, creating a trusted environment for housing and marketplace transactions.
