@@ -22,7 +22,7 @@ The system automatically verifies that users register with valid .edu domain ema
 
 ## Epics
 
-### Manage Users - Administrator
+### Managing Users - Administrator
 Administrators can view all user accounts and their activity. They can suspend accounts that violate policies. Administrators can permanently ban repeat offenders. They can restore accounts that were wrongfully suspended. Admins can search users by email, name, or university affiliation.
 
 User Stories:
@@ -32,7 +32,7 @@ User Stories:
 *   As an administrator, I want to restore wrongfully suspended accounts.
 *   As an administrator, I want to search for specific users quickly.
 
-### Moderate Posts - Administrator/Moderator
+### Moderating Posts - Administrator/Moderator
 Moderators can review reported posts and take appropriate action. They can remove listings that violate guidelines. Moderators can edit posts to remove inappropriate content while preserving legitimate information. They can pin important announcements for community awareness. Moderators can resolve user-generated issues and appeals.
 
 User Stories:
@@ -42,7 +42,7 @@ User Stories:
 *   As a moderator, I want to resolve user-generated issues.
 *   As a moderator, I want to view moderation history for context.
 
-### Create Housing Listing - Student/Moderator
+### Creating Housing Listing - Student/Moderator
 Students can create housing listings by filling out a detailed form with information about their available room or sublet. The system authenticates and verifies that only students with verified .edu emails can post listings. Students can upload multiple photos of their space, which are stored securely in cloud storage. All listing data is validated to ensure accuracy and quality before being saved to the database. Once a listing is successfully created, students receive immediate confirmation on the platform and an email notification with a link to their live listing.
 
 User Stories:
@@ -55,7 +55,7 @@ User Stories:
 *   As a student, I want to receive an email confirmation when my listing goes live.
 *   As a student, I want clear error messages if my listing fails to post.
 
-### Delete Housing Listing - Moderator
+### Deleting Housing Listing - Moderator
 Moderators can remove housing listings that violate platform policies or community guidelines. They can delete listings flagged as spam, scams, or inappropriate content. Moderators can provide reasons for deletion that are communicated to the listing owner. They can bulk delete multiple violating listings from the same user if necessary.
 
 User Stories:
@@ -64,7 +64,7 @@ User Stories:
 *   As a moderator, I want to remove spam or scam listings quickly.
 *   As a moderator, I want to bulk delete multiple violations from one user.
 
-### Review Other Users - Student/Moderator
+### Reviewing Other Users - Student/Moderator
 Students can rate other users after completing transactions or roommate experiences. They can write reviews describing their experience with housing arrangements, marketplace transactions, or roommate compatibility. Students can view ratings and reviews of other users before engaging with them to make informed decisions.
 
 User Stories:
@@ -73,7 +73,7 @@ User Stories:
 *   As a student, I want to view other users' ratings before contacting them.
 *   As a student, I want to see both positive and negative reviews for balanced perspective.
 
-### Create Profile - Student/Moderator
+### Creating Profile - Student/Moderator
 Students can create a comprehensive profile with personal information, university affiliation, and contact preferences. They can add a profile photo and write a bio. Students can specify their housing situation status and marketplace activity. They can set privacy preferences for what information is visible to other users.
 
 User Stories:
@@ -82,7 +82,7 @@ User Stories:
 *   As a student, I want to control what information others can see.
 *   As a student, I want to display my university affiliation.
 
-### Search Housing - Student
+### Searching Housing - Student
 Students can browse available housing using filters for price, neighborhood, move-in date, and room type. They can view detailed listing information including photos, descriptions, and amenities. Students can save their favorite listings for later review and compare multiple options side by side.
 
 User Stories:
@@ -91,7 +91,7 @@ User Stories:
 *   As a student, I want to save listings I'm interested in.
 *   As a student, I want to filter by move-in dates that work for my schedule.
 
-### Search Marketplace - Student
+### Searching Marketplace - Student
 Students can browse marketplace items by category such as furniture, electronics, or textbooks. They can search for specific items using keywords. Students can filter results by price range and condition. They can view detailed item information including photos and seller ratings.
 
 User Stories:
@@ -100,7 +100,7 @@ User Stories:
 *   As a student, I want to filter items by price range.
 *   As a student, I want to see seller ratings before making contact.
 
-### Find Roommates - Student
+### Finding Roommates - Student
 Students can create a roommate profile with lifestyle preferences including smoking habits, pet preferences, cleanliness standards, and sleep schedules. They can browse potential roommates using compatibility filters. Students can view other users' roommate profiles to assess compatibility. They can express interest in potential roommates and start conversations.
 
 User Stories:
@@ -109,7 +109,7 @@ User Stories:
 *   As a student, I want to view detailed roommate profiles before reaching out.
 *   As a student, I want to indicate interest in compatible roommates.
 
-### Create Marketplace Listing - Student
+### Creating Marketplace Listing - Student
 Students can post items for sale with descriptions, prices, and photos. They can categorize items as furniture, electronics, textbooks, or other essentials. Students can set the condition of items and specify pickup or delivery preferences. They can include contact information for interested buyers.
 
 User Stories:
@@ -118,7 +118,7 @@ User Stories:
 *   As a student, I want to specify the condition of my item.
 *   As a student, I want to set pickup or delivery preferences.
 
-### Delete Marketplace Listing - Student
+### Deleting Marketplace Listing - Student
 Students can remove their marketplace listings once items are sold. They can delete listings that are no longer relevant or accurate. Students can mark items as sold before deletion to maintain their seller rating history. They receive confirmation when listings are successfully deleted.
 
 User Stories:
@@ -127,7 +127,7 @@ User Stories:
 *   As a student, I want to remove outdated listings easily.
 *   As a student, I want confirmation that my listing was deleted.
 
-### Message Other Users - Student
+### Messaging Other Users - Student
 Students can send messages to other users about listings or roommate inquiries. They can receive and respond to inquiries about their posts. Students can view their message history with other users. The messaging system provides a safe, monitored communication channel within the platform.
 
 User Stories:
@@ -136,7 +136,7 @@ User Stories:
 *   As a student, I want to view my conversation history.
 *   As a student, I want to report inappropriate messages.
 
-### Automatically Verifies .edu Domain - System
+### Automatically Verifying .edu Domain - System
 The system automatically validates that email addresses used for registration belong to recognized .edu domains. It maintains a database of approved NYC university email domains. The system prevents registration attempts with invalid or non-educational email addresses. This automated check is the first line of defense in maintaining platform integrity.
 
 User Stories:
