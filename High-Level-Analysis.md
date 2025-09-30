@@ -1,108 +1,149 @@
 # High-Level Context Diagram
 ![high_level_context_diagram](images/high_level_context_diagram.png)
-## User Personas
+# High-Level Context Diagram
+![high_level_context_diagram](images/high_level_context_diagram.png)
 
+## User Personas
 ### Student
 
-In our platform, students are NYC college and university students who need housing solutions and a marketplace for essential items. Students can register on CampusNest using their verified .edu email address, ensuring a trusted academic community. They can create and browse housing listings with filters for budget, location, and move-in dates. Students can also post and search for items in the marketplace section including furniture and electronics. After interactions, students can rate and review other users to build community trust. They can report suspicious content or inappropriate behavior and communicate safely through our in-app messaging system.
+In our platform, students are NYC college and university students who need housing solutions and a marketplace for essential items. Students can register on CampusNest using their verified .edu email address, ensuring a trusted community. They can create and browse housing listings with filters for budget, location, and move-in dates. Students can also post and search for items in the marketplace section including furniture, textbooks, and electronics. The platform features a roommate matching system to help students find compatible living partners. After interactions, students can rate and review other users to build community trust. They can communicate safely through our in-app messaging system.
 
 ### Administrator
 
-The administrator continuously moderates content by reviewing reported posts, messages, and user flags. They can suspend or disable accounts that violate platform policies and remove inappropriate housing or marketplace listings. The admin manages user reports and takes appropriate action on flagged content. They also handle appeals from users who feel they were wrongfully suspended.
+The administrator continuously moderates content by reviewing reported posts, messages, and user flags. They can suspend or disable accounts that violate platform policies and remove inappropriate housing or marketplace listings. The admin manages user reports and takes appropriate action on flagged content. They also handle appeals from users who feel they were wrongfully suspended. Administrators have full control over user management and can permanently ban repeat offenders.
 
 ### Moderator
 
-Moderators assist administrators in maintaining platform quality and safety. They review reported content and can take action on inappropriate posts. Moderators monitor housing and marketplace listings for spam, scams, or policy violations. They can issue warnings to users for minor violations and escalate serious issues to administrators. Moderators help maintain community standards by ensuring listings meet quality requirements. They also respond to user inquiries and provide support for common issues.
+Moderators assist administrators in maintaining platform quality and safety. They review reported content and can take action on inappropriate posts. Moderators monitor housing and marketplace listings for spam, scams, or policy violations. They can issue warnings to users for minor violations and escalate serious issues to administrators. Moderators help maintain community standards by ensuring listings meet quality requirements. Moderators can create and delete housing listings, review other users, and create their own profiles as they are also students on the platform.
+
+### System
+
+The system automatically verifies that users register with valid .edu domain email addresses, ensuring only legitimate NYC university students can access the platform. This automated verification is the foundational security layer that maintains the trusted community environment of CampusNest.
 
 ## Epics
 
-### Account Registration & Management - Student
-Students can register on CampusNest by providing their .edu email address, name, and password. They can verify their account through email confirmation. Students can log into the platform using their credentials. They can reset their password if forgotten through email verification. Students can edit their profile including personal information and preferences.
-
-User Stories:
-
-*   As a student, I want to create an account using my .edu email address so that I can access the platform.
-*   As a student, I want to verify my email so that my account becomes active.
-*   As a student, I want to log into my account using my email and password.
-*   As a student, I want to reset my password via email if I forget it.
-*   As a student, I want to edit my profile information including name and preferences.
-
-### CRUD and Browse Housing Info - Student
-Students can create housing listings with details like rent, location, room type, and availability dates. They can browse available housing using filters for price, neighborhood, and move-in date. Students can view detailed listing information including photos and descriptions. They can update their own listings with new information. Students can delete their listings once housing is found.
-
-User Stories:
-
-*   As a student, I want to create a housing listing with rent and location details.
-*   As a student, I want to browse available housing filtered by my budget and preferred location.
-*   As a student, I want to view complete listing details including photos and amenities.
-*   As a student, I want to update my listing when details change.
-*   As a student, I want to delete my listing when I find a tenant.
-
-### CRUD and Browse Marketplace Info - Student
-Students can post items for sale with descriptions, prices, and photos. They can browse marketplace items by category such as furniture, electronics, or textbooks. Students can search for specific items using keywords. They can update their item listings with new prices or details. Students can mark items as sold when transactions are complete.
-
-User Stories:
-*   As a student, I want to post items for sale with photos and prices.
-*   As a student, I want to browse marketplace items by category.
-*   As a student, I want to search for specific items I need.
-*   As a student, I want to update my item listing details.
-*   As a student, I want to mark my items as sold.
-
-### Rate and Review Other Users - Student
-Students can rate other users after completing transactions or roommate experiences. They can write reviews describing their experience. Students can view ratings and reviews of other users before engaging with them.
-
-User Stories:
-*   As a student, I want to rate another user after our interaction.
-*   As a student, I want to write a review about my experience.
-*   As a student, I want to view other users' ratings before contacting them.
-
-### In-app Messaging - Student
-Students can send messages to other users about listings. They can receive and respond to inquiries about their posts. Students can view their message history with other users.
-
-User Stories:
-*   As a student, I want to message someone about their listing.
-*   As a student, I want to receive and respond to messages about my posts.
-*   As a student, I want to view my conversation history.
-  
-### Report and Flags - Student
-Students can report inappropriate content or suspicious behavior. They can flag listings that appear to be scams. Students can report users who violate platform policies.
-
-User Stories:
-*   As a student, I want to report inappropriate content.
-*   As a student, I want to flag suspicious listings.
-*   As a student, I want to report users who violate policies.
-*   As a student, I want to block users who are bothering or harassing me
-
-### User Management - Administrator
-Administrators can view all user accounts and their activity. They can suspend accounts that violate policies. Administrators can permanently ban repeat offenders. They can restore accounts that were wrongfully suspended.
+### Manage Users - Administrator
+Administrators can view all user accounts and their activity. They can suspend accounts that violate policies. Administrators can permanently ban repeat offenders. They can restore accounts that were wrongfully suspended. Admins can search users by email, name, or university affiliation.
 
 User Stories:
 *   As an administrator, I want to view user account details and activity.
 *   As an administrator, I want to suspend accounts that violate our policies.
 *   As an administrator, I want to permanently ban users with repeated violations.
 *   As an administrator, I want to restore wrongfully suspended accounts.
-
-### User Authentication - Administrator
-Administrators verify that users have valid .edu email addresses. They manage the list of approved educational institutions. Administrators can manually verify special cases.
-
-User Stories:
-*   As an administrator, I want to verify users have valid .edu emails.
+*   As an administrator, I want to search for specific users quickly.
 
 ### Moderate Posts - Administrator/Moderator
-Moderators can review reported posts and take appropriate action. They can remove listings that violate guidelines. Moderators can edit posts to remove inappropriate content. They can pin important announcements.
+Moderators can review reported posts and take appropriate action. They can remove listings that violate guidelines. Moderators can edit posts to remove inappropriate content while preserving legitimate information. They can pin important announcements for community awareness. Moderators can resolve user-generated issues and appeals.
 
 User Stories:
 *   As a moderator, I want to review reported posts.
 *   As a moderator, I want to remove inappropriate listings.
 *   As a moderator, I want to pin important announcements.
-*   As a moderator, I want to resolve user generated issues.
+*   As a moderator, I want to resolve user-generated issues.
+*   As a moderator, I want to view moderation history for context.
 
-### Moderate Users - Administrator/Moderator
-Moderators can issue warnings to users for minor violations. They can temporarily restrict user privileges. Moderators can escalate serious issues to administrators.
+### Create Housing Listing - Student/Moderator
+Students can create housing listings by filling out a detailed form with information about their available room or sublet. The system authenticates and verifies that only students with verified .edu emails can post listings. Students can upload multiple photos of their space, which are stored securely in cloud storage. All listing data is validated to ensure accuracy and quality before being saved to the database. Once a listing is successfully created, students receive immediate confirmation on the platform and an email notification with a link to their live listing.
 
 User Stories:
-*   As a moderator, I want to issue warnings for minor violations.
-*   As a moderator, I want to escalate serious issues to administrators.
+*   As a student, I want to fill out a form to create a housing listing so that I can advertise my room or sublet.
+*   As the system, I want to verify that only authenticated students with verified .edu emails can create listings.
+*   As the system, I want to validate all listing data to ensure quality and prevent errors.
+*   As a student, I want my listing photos to be stored securely and load quickly.
+*   As the system, I want to store all listing details in the database with references to image URLs.
+*   As a student, I want to see confirmation that my listing was posted successfully.
+*   As a student, I want to receive an email confirmation when my listing goes live.
+*   As a student, I want clear error messages if my listing fails to post.
+
+### Delete Housing Listing - Moderator
+Moderators can remove housing listings that violate platform policies or community guidelines. They can delete listings flagged as spam, scams, or inappropriate content. Moderators can provide reasons for deletion that are communicated to the listing owner. They can bulk delete multiple violating listings from the same user if necessary.
+
+User Stories:
+*   As a moderator, I want to delete housing listings that violate policies.
+*   As a moderator, I want to provide deletion reasons to users.
+*   As a moderator, I want to remove spam or scam listings quickly.
+*   As a moderator, I want to bulk delete multiple violations from one user.
+
+### Review Other Users - Student/Moderator
+Students can rate other users after completing transactions or roommate experiences. They can write reviews describing their experience with housing arrangements, marketplace transactions, or roommate compatibility. Students can view ratings and reviews of other users before engaging with them to make informed decisions.
+
+User Stories:
+*   As a student, I want to rate another user after our interaction.
+*   As a student, I want to write a review about my experience.
+*   As a student, I want to view other users' ratings before contacting them.
+*   As a student, I want to see both positive and negative reviews for balanced perspective.
+
+### Create Profile - Student/Moderator
+Students can create a comprehensive profile with personal information, university affiliation, and contact preferences. They can add a profile photo and write a bio. Students can specify their housing situation status and marketplace activity. They can set privacy preferences for what information is visible to other users.
+
+User Stories:
+*   As a student, I want to create a profile with my basic information.
+*   As a student, I want to add a profile photo to build trust.
+*   As a student, I want to control what information others can see.
+*   As a student, I want to display my university affiliation.
+
+### Search Housing - Student
+Students can browse available housing using filters for price, neighborhood, move-in date, and room type. They can view detailed listing information including photos, descriptions, and amenities. Students can save their favorite listings for later review and compare multiple options side by side.
+
+User Stories:
+*   As a student, I want to browse available housing filtered by my budget and preferred location.
+*   As a student, I want to view complete listing details including photos and amenities.
+*   As a student, I want to save listings I'm interested in.
+*   As a student, I want to filter by move-in dates that work for my schedule.
+
+### Search Marketplace - Student
+Students can browse marketplace items by category such as furniture, electronics, or textbooks. They can search for specific items using keywords. Students can filter results by price range and condition. They can view detailed item information including photos and seller ratings.
+
+User Stories:
+*   As a student, I want to browse marketplace items by category.
+*   As a student, I want to search for specific items I need.
+*   As a student, I want to filter items by price range.
+*   As a student, I want to see seller ratings before making contact.
+
+### Find Roommates - Student
+Students can create a roommate profile with lifestyle preferences including smoking habits, pet preferences, cleanliness standards, and sleep schedules. They can browse potential roommates using compatibility filters. Students can view other users' roommate profiles to assess compatibility. They can express interest in potential roommates and start conversations.
+
+User Stories:
+*   As a student, I want to create a roommate profile with my lifestyle preferences.
+*   As a student, I want to browse potential roommates filtered by compatibility.
+*   As a student, I want to view detailed roommate profiles before reaching out.
+*   As a student, I want to indicate interest in compatible roommates.
+
+### Create Marketplace Listing - Student
+Students can post items for sale with descriptions, prices, and photos. They can categorize items as furniture, electronics, textbooks, or other essentials. Students can set the condition of items and specify pickup or delivery preferences. They can include contact information for interested buyers.
+
+User Stories:
+*   As a student, I want to post items for sale with photos and prices.
+*   As a student, I want to categorize my items so buyers can find them easily.
+*   As a student, I want to specify the condition of my item.
+*   As a student, I want to set pickup or delivery preferences.
+
+### Delete Marketplace Listing - Student
+Students can remove their marketplace listings once items are sold. They can delete listings that are no longer relevant or accurate. Students can mark items as sold before deletion to maintain their seller rating history. They receive confirmation when listings are successfully deleted.
+
+User Stories:
+*   As a student, I want to delete my listing when the item is sold.
+*   As a student, I want to mark items as sold before deleting.
+*   As a student, I want to remove outdated listings easily.
+*   As a student, I want confirmation that my listing was deleted.
+
+### Message Other Users - Student
+Students can send messages to other users about listings or roommate inquiries. They can receive and respond to inquiries about their posts. Students can view their message history with other users. The messaging system provides a safe, monitored communication channel within the platform.
+
+User Stories:
+*   As a student, I want to message someone about their listing.
+*   As a student, I want to receive and respond to messages about my posts.
+*   As a student, I want to view my conversation history.
+*   As a student, I want to report inappropriate messages.
+
+### Automatically Verifies .edu Domain - System
+The system automatically validates that email addresses used for registration belong to recognized .edu domains. It maintains a database of approved NYC university email domains. The system prevents registration attempts with invalid or non-educational email addresses. This automated check is the first line of defense in maintaining platform integrity.
+
+User Stories:
+*   As the system, I want to automatically verify .edu email domains during registration.
+*   As the system, I want to reject invalid email domains immediately.
+*   As the system, I want to maintain an updated list of NYC university domains.
+*   As the system, I want to log failed verification attempts for security monitoring.
 
 ## User Stories for Account Registration & Management
 
