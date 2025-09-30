@@ -1,7 +1,5 @@
 # High-Level Context Diagram
 ![high_level_context_diagram](images/high_level_context_diagram.png)
-# High-Level Context Diagram
-![high_level_context_diagram](images/high_level_context_diagram.png)
 
 ## User Personas
 ### Student
